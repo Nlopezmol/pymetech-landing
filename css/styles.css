@@ -908,16 +908,20 @@ ul {
 .footer-logo {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: var(--color-white);
-    font-family: var(--font-heading);
     margin-bottom: var(--spacing-sm);
 }
 
-.footer-logo i {
-    font-size: 1.75rem;
+.footer-logo .logo-text {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color-white);
+    letter-spacing: -0.5px;
+}
+
+.footer-logo .logo-highlight {
+    color: var(--color-accent);
+    font-weight: 800;
 }
 
 .footer-section p {
